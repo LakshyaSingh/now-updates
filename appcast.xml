@@ -3,6 +3,20 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.13</title>
+            <pubDate>Sat, 28 Nov 2026 19:42:18 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>253</sparkle:version>
+            <sparkle:shortVersionString>2.16.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.13
+
+- The full-screen player now hides the pointer when you're not moving it. You can turn this off in Settings, General.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.13/Now-2.16.13.zip" length="9221206" type="application/octet-stream" sparkle:edSignature="Y6DjkFInXgrSVKGAFSWEjvSy1yZcSSpmKOWjNzbBUpd0utS8MSzQFgGzj02bxNt33PgGJOBHwLMpsCkZzixJAw=="/>
+        </item>
+        <item>
             <title>2.16.12</title>
             <pubDate>Fri, 27 Nov 2026 11:44:39 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -30,20 +44,6 @@
 - Fixed album art sometimes staying blank for a song.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.11/Now-2.16.11.zip" length="9213032" type="application/octet-stream" sparkle:edSignature="GU/9Lg4NhQqxIzo/ctTj7btRFagOh0i8hvzBuynN1LLpU4dsuP60oXRAoyV08ko2jbnHCP+Dg/QiDFdrIwmDCw=="/>
-        </item>
-        <item>
-            <title>2.16.10</title>
-            <pubDate>Sun, 22 Nov 2026 12:47:46 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>250</sparkle:version>
-            <sparkle:shortVersionString>2.16.10</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.10
-
-- Music now pauses when any microphone is in use, not just the default one. Dictating into your Mac's microphone with headphones connected pauses it again.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.10/Now-2.16.10.zip" length="9212999" type="application/octet-stream" sparkle:edSignature="iKGel7CU1GHTJsfsK24InlmiRt0k5j9ZPkDW/IDz6lZjW24AEqyeyRMI8k+GlA8INQJFhfNKlNHFnJVltIRfCw=="/>
         </item>
     </channel>
 </rss>
