@@ -3,6 +3,20 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.21</title>
+            <pubDate>Wed, 09 Dec 2026 23:30:33 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>261</sparkle:version>
+            <sparkle:shortVersionString>2.16.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.21
+
+- Fixed the widget staying on screen after you paused in the full-screen player and closed it. It now hides after a few seconds, like any pause.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.21/Now-2.16.21.zip" length="9230159" type="application/octet-stream" sparkle:edSignature="F0zApdujlcrdnFgPstXCuLEXjdSHZ+P6fDwmbI0Cx6V+xAMqVcMMb0nWO+SlEOXKEI+oqNHWSTIinvxjFmznCA=="/>
+        </item>
+        <item>
             <title>2.16.20</title>
             <pubDate>Wed, 09 Dec 2026 23:27:08 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -30,20 +44,6 @@
 - The volume bar in the menu bar panel now matches the progress bar's color.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.19/Now-2.16.19.zip" length="9238335" type="application/octet-stream" sparkle:edSignature="MUcYxlTvt6Giw81pqjwseE2JECeAqCM1HEiNxRTfdIDqrzvY82FRycJN9GslpafUz+THSFeply4nYuUWSY6iCw=="/>
-        </item>
-        <item>
-            <title>2.16.18</title>
-            <pubDate>Wed, 09 Dec 2026 22:43:42 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>258</sparkle:version>
-            <sparkle:shortVersionString>2.16.18</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.18
-
-- Fixed the menu bar panel's ··· button, which looked cramped next to the settings button.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.18/Now-2.16.18.zip" length="9232901" type="application/octet-stream" sparkle:edSignature="Pa1r76u2mRhdSPgzdVvmJ8HWS9SNqQDxkQ7LdRU8FtbBXmk0ywKDMwxoFI8qtSNG+f02skGnpzUTQni9bmRUCQ=="/>
         </item>
     </channel>
 </rss>
