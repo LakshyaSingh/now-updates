@@ -3,6 +3,21 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.20</title>
+            <pubDate>Wed, 09 Dec 2026 23:27:08 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>260</sparkle:version>
+            <sparkle:shortVersionString>2.16.20</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.20
+
+- In the menu bar panel, the song's progress bar and the volume bar are now standard sliders that always share the same color.
+- You can drag the progress bar to jump to any point in the song.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.20/Now-2.16.20.zip" length="9229757" type="application/octet-stream" sparkle:edSignature="5tcNug1uCeyvWPrYf5X1SyYTRxAQJ0ak8CF5eq02q/VSOgZvZMXTivmGlYeN/71QT11LpI2QDaiUDjSXl3p2Dg=="/>
+        </item>
+        <item>
             <title>2.16.19</title>
             <pubDate>Wed, 09 Dec 2026 23:21:13 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -29,20 +44,6 @@
 - Fixed the menu bar panel's ··· button, which looked cramped next to the settings button.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.18/Now-2.16.18.zip" length="9232901" type="application/octet-stream" sparkle:edSignature="Pa1r76u2mRhdSPgzdVvmJ8HWS9SNqQDxkQ7LdRU8FtbBXmk0ywKDMwxoFI8qtSNG+f02skGnpzUTQni9bmRUCQ=="/>
-        </item>
-        <item>
-            <title>2.16.17</title>
-            <pubDate>Wed, 09 Dec 2026 22:40:03 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>257</sparkle:version>
-            <sparkle:shortVersionString>2.16.17</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.17
-
-- The menu bar panel now uses Liquid Glass like Control Center, with glass tiles and Control Center-style toggles.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.17/Now-2.16.17.zip" length="9232826" type="application/octet-stream" sparkle:edSignature="aOkO3ExsCvWkdb5z5pxjqeHVJAyIUh8Ro3TGNqCMdKGxAs3ZD3tS/WA5bUU7cmAb+0w/dMSHop8HGS8eMX4/Aw=="/>
         </item>
     </channel>
 </rss>
