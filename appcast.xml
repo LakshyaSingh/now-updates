@@ -3,6 +3,20 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.19</title>
+            <pubDate>Wed, 09 Dec 2026 23:21:13 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>259</sparkle:version>
+            <sparkle:shortVersionString>2.16.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.19
+
+- The volume bar in the menu bar panel now matches the progress bar's color.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.19/Now-2.16.19.zip" length="9238335" type="application/octet-stream" sparkle:edSignature="MUcYxlTvt6Giw81pqjwseE2JECeAqCM1HEiNxRTfdIDqrzvY82FRycJN9GslpafUz+THSFeply4nYuUWSY6iCw=="/>
+        </item>
+        <item>
             <title>2.16.18</title>
             <pubDate>Wed, 09 Dec 2026 22:43:42 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -29,20 +43,6 @@
 - The menu bar panel now uses Liquid Glass like Control Center, with glass tiles and Control Center-style toggles.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.17/Now-2.16.17.zip" length="9232826" type="application/octet-stream" sparkle:edSignature="aOkO3ExsCvWkdb5z5pxjqeHVJAyIUh8Ro3TGNqCMdKGxAs3ZD3tS/WA5bUU7cmAb+0w/dMSHop8HGS8eMX4/Aw=="/>
-        </item>
-        <item>
-            <title>2.16.16</title>
-            <pubDate>Wed, 09 Dec 2026 22:20:46 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>256</sparkle:version>
-            <sparkle:shortVersionString>2.16.16</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.16
-
-- The widget's playback controls, volume slider and heart button now use Liquid Glass, and stay easy to read over light album art.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.16/Now-2.16.16.zip" length="9216693" type="application/octet-stream" sparkle:edSignature="7+EqAlwEkdMUCZlNLp9O+Tx+ad/Kh46sJv5wV1VYoOf3Pb34pvSjSncMBp8sBMsFBSkzHwbK1tPaMGUkWr83DA=="/>
         </item>
     </channel>
 </rss>
