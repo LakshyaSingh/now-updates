@@ -3,6 +3,20 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.17</title>
+            <pubDate>Wed, 09 Dec 2026 22:40:03 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>257</sparkle:version>
+            <sparkle:shortVersionString>2.16.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.17
+
+- The menu bar panel now uses Liquid Glass like Control Center, with glass tiles and Control Center-style toggles.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.17/Now-2.16.17.zip" length="9232826" type="application/octet-stream" sparkle:edSignature="aOkO3ExsCvWkdb5z5pxjqeHVJAyIUh8Ro3TGNqCMdKGxAs3ZD3tS/WA5bUU7cmAb+0w/dMSHop8HGS8eMX4/Aw=="/>
+        </item>
+        <item>
             <title>2.16.16</title>
             <pubDate>Wed, 09 Dec 2026 22:20:46 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -30,21 +44,6 @@
 - Removed the Focus filter and the Focus links.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.15/Now-2.16.15.zip" length="9208477" type="application/octet-stream" sparkle:edSignature="SxF5HNZyIGaJqk1NLY42URaH2tnE4ApYrUXof6+MQsPV9fXfb6rrJXitkmDVi1SR8UDzBMuUM+jPjNMGAKKQDQ=="/>
-        </item>
-        <item>
-            <title>2.16.14</title>
-            <pubDate>Sun, 29 Nov 2026 12:17:26 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>254</sparkle:version>
-            <sparkle:shortVersionString>2.16.14</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.14
-
-- The full-screen player's buttons stay dark and readable over light album art.
-- The close button, volume and lyrics button now hide along with the pointer and come back when you move it.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.14/Now-2.16.14.zip" length="9223859" type="application/octet-stream" sparkle:edSignature="TVbbMgSY9/GiRTHvaAjjoOebDqBTfreaisCkm0/o+q/NS5I2wYxze+VZinJ41OeOtCGojfuyIMl7dEZxpzrrAQ=="/>
         </item>
     </channel>
 </rss>
