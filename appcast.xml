@@ -3,6 +3,21 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.22</title>
+            <pubDate>Wed, 09 Dec 2026 23:36:43 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>262</sparkle:version>
+            <sparkle:shortVersionString>2.16.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.22
+
+- A redesigned welcome guide with a fresh macOS look and step-by-step help for the Chrome extension.
+- Show in Finder for the Chrome extension now works.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.22/Now-2.16.22.zip" length="9255914" type="application/octet-stream" sparkle:edSignature="mYRHfg0CNeVeo48sNwkzdpr4C//OKlltR9Se5ep//CR15EPYGWdDv6+FzV18EBY6pUJcX3p91/bJbEBFa4bYAQ=="/>
+        </item>
+        <item>
             <title>2.16.21</title>
             <pubDate>Wed, 09 Dec 2026 23:30:33 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -30,20 +45,6 @@
 - You can drag the progress bar to jump to any point in the song.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.20/Now-2.16.20.zip" length="9229757" type="application/octet-stream" sparkle:edSignature="5tcNug1uCeyvWPrYf5X1SyYTRxAQJ0ak8CF5eq02q/VSOgZvZMXTivmGlYeN/71QT11LpI2QDaiUDjSXl3p2Dg=="/>
-        </item>
-        <item>
-            <title>2.16.19</title>
-            <pubDate>Wed, 09 Dec 2026 23:21:13 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>259</sparkle:version>
-            <sparkle:shortVersionString>2.16.19</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.19
-
-- The volume bar in the menu bar panel now matches the progress bar's color.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.19/Now-2.16.19.zip" length="9238335" type="application/octet-stream" sparkle:edSignature="MUcYxlTvt6Giw81pqjwseE2JECeAqCM1HEiNxRTfdIDqrzvY82FRycJN9GslpafUz+THSFeply4nYuUWSY6iCw=="/>
         </item>
     </channel>
 </rss>
