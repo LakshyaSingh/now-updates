@@ -3,6 +3,20 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.16</title>
+            <pubDate>Wed, 09 Dec 2026 22:20:46 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>256</sparkle:version>
+            <sparkle:shortVersionString>2.16.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.16
+
+- The widget's playback controls, volume slider and heart button now use Liquid Glass, and stay easy to read over light album art.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.16/Now-2.16.16.zip" length="9216693" type="application/octet-stream" sparkle:edSignature="7+EqAlwEkdMUCZlNLp9O+Tx+ad/Kh46sJv5wV1VYoOf3Pb34pvSjSncMBp8sBMsFBSkzHwbK1tPaMGUkWr83DA=="/>
+        </item>
+        <item>
             <title>2.16.15</title>
             <pubDate>Wed, 09 Dec 2026 22:11:31 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -31,20 +45,6 @@
 - The close button, volume and lyrics button now hide along with the pointer and come back when you move it.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.14/Now-2.16.14.zip" length="9223859" type="application/octet-stream" sparkle:edSignature="TVbbMgSY9/GiRTHvaAjjoOebDqBTfreaisCkm0/o+q/NS5I2wYxze+VZinJ41OeOtCGojfuyIMl7dEZxpzrrAQ=="/>
-        </item>
-        <item>
-            <title>2.16.13</title>
-            <pubDate>Sat, 28 Nov 2026 19:42:18 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>253</sparkle:version>
-            <sparkle:shortVersionString>2.16.13</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.13
-
-- The full-screen player now hides the pointer when you're not moving it. You can turn this off in Settings, General.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.13/Now-2.16.13.zip" length="9221206" type="application/octet-stream" sparkle:edSignature="Y6DjkFInXgrSVKGAFSWEjvSy1yZcSSpmKOWjNzbBUpd0utS8MSzQFgGzj02bxNt33PgGJOBHwLMpsCkZzixJAw=="/>
         </item>
     </channel>
 </rss>
