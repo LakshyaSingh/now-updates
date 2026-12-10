@@ -3,6 +3,20 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.18</title>
+            <pubDate>Wed, 09 Dec 2026 22:43:42 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>258</sparkle:version>
+            <sparkle:shortVersionString>2.16.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.18
+
+- Fixed the menu bar panel's ··· button, which looked cramped next to the settings button.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.18/Now-2.16.18.zip" length="9232901" type="application/octet-stream" sparkle:edSignature="Pa1r76u2mRhdSPgzdVvmJ8HWS9SNqQDxkQ7LdRU8FtbBXmk0ywKDMwxoFI8qtSNG+f02skGnpzUTQni9bmRUCQ=="/>
+        </item>
+        <item>
             <title>2.16.17</title>
             <pubDate>Wed, 09 Dec 2026 22:40:03 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -29,21 +43,6 @@
 - The widget's playback controls, volume slider and heart button now use Liquid Glass, and stay easy to read over light album art.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.16/Now-2.16.16.zip" length="9216693" type="application/octet-stream" sparkle:edSignature="7+EqAlwEkdMUCZlNLp9O+Tx+ad/Kh46sJv5wV1VYoOf3Pb34pvSjSncMBp8sBMsFBSkzHwbK1tPaMGUkWr83DA=="/>
-        </item>
-        <item>
-            <title>2.16.15</title>
-            <pubDate>Wed, 09 Dec 2026 22:11:31 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>255</sparkle:version>
-            <sparkle:shortVersionString>2.16.15</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.15
-
-- Settings has a fresh look to match macOS 27, with colored icons and a header for each section.
-- Removed the Focus filter and the Focus links.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.15/Now-2.16.15.zip" length="9208477" type="application/octet-stream" sparkle:edSignature="SxF5HNZyIGaJqk1NLY42URaH2tnE4ApYrUXof6+MQsPV9fXfb6rrJXitkmDVi1SR8UDzBMuUM+jPjNMGAKKQDQ=="/>
         </item>
     </channel>
 </rss>
