@@ -3,6 +3,23 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.23</title>
+            <pubDate>Thu, 17 Dec 2026 12:49:55 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>263</sparkle:version>
+            <sparkle:shortVersionString>2.16.23</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.23
+
+- Simpler Settings with five sections, a sample song in the preview, and clearer labels.
+- You can now change the keyboard shortcuts.
+- The menu bar panel uses Control Center-style tiles.
+- Buttons respond as soon as you press them.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.23/Now-2.16.23.zip" length="9277052" type="application/octet-stream" sparkle:edSignature="4KhIY2ycTPRYg3kpnTzdV3q1ZmdN8qQdxLIohG9UJi9TIiFPh0jPm3D0vAEQA3lIyGGYixImakydWzM66qp0CA=="/>
+        </item>
+        <item>
             <title>2.16.22</title>
             <pubDate>Wed, 09 Dec 2026 23:36:43 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -30,21 +47,6 @@
 - Fixed the widget staying on screen after you paused in the full-screen player and closed it. It now hides after a few seconds, like any pause.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.21/Now-2.16.21.zip" length="9230159" type="application/octet-stream" sparkle:edSignature="F0zApdujlcrdnFgPstXCuLEXjdSHZ+P6fDwmbI0Cx6V+xAMqVcMMb0nWO+SlEOXKEI+oqNHWSTIinvxjFmznCA=="/>
-        </item>
-        <item>
-            <title>2.16.20</title>
-            <pubDate>Wed, 09 Dec 2026 23:27:08 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>260</sparkle:version>
-            <sparkle:shortVersionString>2.16.20</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.20
-
-- In the menu bar panel, the song's progress bar and the volume bar are now standard sliders that always share the same color.
-- You can drag the progress bar to jump to any point in the song.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.20/Now-2.16.20.zip" length="9229757" type="application/octet-stream" sparkle:edSignature="5tcNug1uCeyvWPrYf5X1SyYTRxAQJ0ak8CF5eq02q/VSOgZvZMXTivmGlYeN/71QT11LpI2QDaiUDjSXl3p2Dg=="/>
         </item>
     </channel>
 </rss>
