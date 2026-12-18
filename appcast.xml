@@ -3,6 +3,23 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.25</title>
+            <pubDate>Thu, 17 Dec 2026 16:09:56 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>265</sparkle:version>
+            <sparkle:shortVersionString>2.16.25</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.25
+
+- Pressing Escape closes the full-screen player right away.
+- Skipping songs quickly no longer makes the cover jump.
+- Swiping the artwork feels more natural when you let go or swipe far.
+- A calmer bounce when you press play.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.25/Now-2.16.25.zip" length="9283450" type="application/octet-stream" sparkle:edSignature="TsVrJ3Mzjna3K70XpdT8bEmIpYqqFZnoyidFGi5nxW3A0RB77wmzuu48xvgVVmOYfKSz4NMuOBzFLrRTVpm+AQ=="/>
+        </item>
+        <item>
             <title>2.16.24</title>
             <pubDate>Thu, 17 Dec 2026 16:02:21 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -33,21 +50,6 @@
 - Buttons respond as soon as you press them.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.23/Now-2.16.23.zip" length="9277052" type="application/octet-stream" sparkle:edSignature="4KhIY2ycTPRYg3kpnTzdV3q1ZmdN8qQdxLIohG9UJi9TIiFPh0jPm3D0vAEQA3lIyGGYixImakydWzM66qp0CA=="/>
-        </item>
-        <item>
-            <title>2.16.22</title>
-            <pubDate>Wed, 09 Dec 2026 23:36:43 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>262</sparkle:version>
-            <sparkle:shortVersionString>2.16.22</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.22
-
-- A redesigned welcome guide with a fresh macOS look and step-by-step help for the Chrome extension.
-- Show in Finder for the Chrome extension now works.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.22/Now-2.16.22.zip" length="9255914" type="application/octet-stream" sparkle:edSignature="mYRHfg0CNeVeo48sNwkzdpr4C//OKlltR9Se5ep//CR15EPYGWdDv6+FzV18EBY6pUJcX3p91/bJbEBFa4bYAQ=="/>
         </item>
     </channel>
 </rss>
