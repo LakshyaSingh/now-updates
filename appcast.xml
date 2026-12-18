@@ -3,6 +3,20 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.26</title>
+            <pubDate>Fri, 18 Dec 2026 12:17:23 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>266</sparkle:version>
+            <sparkle:shortVersionString>2.16.26</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.26
+
+- Now uses much less battery while music plays with lyrics on the widget.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.26/Now-2.16.26.zip" length="9287278" type="application/octet-stream" sparkle:edSignature="VoqAjGyFDgyZepxKzPXRlXXTVk0EFIKzjeaMlS3WrCcir0Nz7RT5edirNmPMmXB+eO5flB3q85OsXkv2HRn+DQ=="/>
+        </item>
+        <item>
             <title>2.16.25</title>
             <pubDate>Thu, 17 Dec 2026 16:09:56 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -33,23 +47,6 @@
 - Closing the full-screen player is smoother.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.24/Now-2.16.24.zip" length="9277467" type="application/octet-stream" sparkle:edSignature="R4Q53sDN8i0rPg0HIbrIBnkA1ncucBwF7dYPM4zdWLkRsVaWRWIVcDtqGxV0sMW2WBabqqd6q/oZjq646Yj3CA=="/>
-        </item>
-        <item>
-            <title>2.16.23</title>
-            <pubDate>Thu, 17 Dec 2026 12:49:55 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>263</sparkle:version>
-            <sparkle:shortVersionString>2.16.23</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.23
-
-- Simpler Settings with five sections, a sample song in the preview, and clearer labels.
-- You can now change the keyboard shortcuts.
-- The menu bar panel uses Control Center-style tiles.
-- Buttons respond as soon as you press them.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.23/Now-2.16.23.zip" length="9277052" type="application/octet-stream" sparkle:edSignature="4KhIY2ycTPRYg3kpnTzdV3q1ZmdN8qQdxLIohG9UJi9TIiFPh0jPm3D0vAEQA3lIyGGYixImakydWzM66qp0CA=="/>
         </item>
     </channel>
 </rss>
