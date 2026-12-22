@@ -3,6 +3,20 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.31</title>
+            <pubDate>Tue, 22 Dec 2026 14:44:42 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>271</sparkle:version>
+            <sparkle:shortVersionString>2.16.31</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.31
+
+- Lyrics in the full-screen player move from line to line softly again, without a brief flash at the start.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.31/Now-2.16.31.zip" length="9220168" type="application/octet-stream" sparkle:edSignature="bXQPU7KRyQO3nGEIessvUiiGBC4LO8CcXpIXrQWB9cXMbAW0bP/47fbi3QUzGFpAM8xHyQAOwIaqumlRE+a3CA=="/>
+        </item>
+        <item>
             <title>2.16.30</title>
             <pubDate>Tue, 22 Dec 2026 14:29:30 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -30,22 +44,6 @@
 - Behind-the-scenes cleanup: removed old code and files the app no longer uses. Everything works the same as before.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.29/Now-2.16.29.zip" length="9207264" type="application/octet-stream" sparkle:edSignature="1iAzkB6MDkS5qp1aFd4Zhqnn/aQ64uH2TDt1SEhozg4l/DVFoK93P5ozVH+sGsFlAKlMTHAwUpf3LC4xTAqlAQ=="/>
-        </item>
-        <item>
-            <title>2.16.28</title>
-            <pubDate>Tue, 22 Dec 2026 12:56:53 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>268</sparkle:version>
-            <sparkle:shortVersionString>2.16.28</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.28
-
-- Word-by-word lyrics in full screen use much less battery.
-- Long words that wrap onto two rows now light up fully.
-- Lyrics catch up faster after you skip back while paused.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.28/Now-2.16.28.zip" length="9303345" type="application/octet-stream" sparkle:edSignature="ZZayS/08cEX5eU5CaHxGACUgmj9uz6GM2yQC8+pTOTRF1AI6EvvsWA4HPDUgwBaP1BDb7sTmEiGuGc2+XB14Bw=="/>
         </item>
     </channel>
 </rss>
