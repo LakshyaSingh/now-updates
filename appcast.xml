@@ -3,6 +3,20 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.27</title>
+            <pubDate>Tue, 22 Dec 2026 12:45:25 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>267</sparkle:version>
+            <sparkle:shortVersionString>2.16.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.27
+
+- The full-screen player uses much less battery while a song with word-by-word lyrics is paused.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.27/Now-2.16.27.zip" length="9289297" type="application/octet-stream" sparkle:edSignature="0qQj1NWf5a6STIm071NopaieWwUn+qhngYb8tEJ8tkO9NM5xtIQIe+K616LPHngpg8nCO9nTKbrISYzgw7NtDQ=="/>
+        </item>
+        <item>
             <title>2.16.26</title>
             <pubDate>Fri, 18 Dec 2026 12:17:23 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -32,21 +46,6 @@
 - A calmer bounce when you press play.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.25/Now-2.16.25.zip" length="9283450" type="application/octet-stream" sparkle:edSignature="TsVrJ3Mzjna3K70XpdT8bEmIpYqqFZnoyidFGi5nxW3A0RB77wmzuu48xvgVVmOYfKSz4NMuOBzFLrRTVpm+AQ=="/>
-        </item>
-        <item>
-            <title>2.16.24</title>
-            <pubDate>Thu, 17 Dec 2026 16:02:21 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>264</sparkle:version>
-            <sparkle:shortVersionString>2.16.24</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.24
-
-- The full-screen player's colors now appear right away when it opens.
-- Closing the full-screen player is smoother.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.24/Now-2.16.24.zip" length="9277467" type="application/octet-stream" sparkle:edSignature="R4Q53sDN8i0rPg0HIbrIBnkA1ncucBwF7dYPM4zdWLkRsVaWRWIVcDtqGxV0sMW2WBabqqd6q/oZjq646Yj3CA=="/>
         </item>
     </channel>
 </rss>
