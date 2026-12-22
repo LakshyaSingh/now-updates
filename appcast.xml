@@ -3,6 +3,20 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.29</title>
+            <pubDate>Tue, 22 Dec 2026 13:52:51 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>269</sparkle:version>
+            <sparkle:shortVersionString>2.16.29</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.29
+
+- Behind-the-scenes cleanup: removed old code and files the app no longer uses. Everything works the same as before.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.29/Now-2.16.29.zip" length="9207264" type="application/octet-stream" sparkle:edSignature="1iAzkB6MDkS5qp1aFd4Zhqnn/aQ64uH2TDt1SEhozg4l/DVFoK93P5ozVH+sGsFlAKlMTHAwUpf3LC4xTAqlAQ=="/>
+        </item>
+        <item>
             <title>2.16.28</title>
             <pubDate>Tue, 22 Dec 2026 12:56:53 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -31,20 +45,6 @@
 - The full-screen player uses much less battery while a song with word-by-word lyrics is paused.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.27/Now-2.16.27.zip" length="9289297" type="application/octet-stream" sparkle:edSignature="0qQj1NWf5a6STIm071NopaieWwUn+qhngYb8tEJ8tkO9NM5xtIQIe+K616LPHngpg8nCO9nTKbrISYzgw7NtDQ=="/>
-        </item>
-        <item>
-            <title>2.16.26</title>
-            <pubDate>Fri, 18 Dec 2026 12:17:23 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>266</sparkle:version>
-            <sparkle:shortVersionString>2.16.26</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.26
-
-- Now uses much less battery while music plays with lyrics on the widget.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.26/Now-2.16.26.zip" length="9287278" type="application/octet-stream" sparkle:edSignature="VoqAjGyFDgyZepxKzPXRlXXTVk0EFIKzjeaMlS3WrCcir0Nz7RT5edirNmPMmXB+eO5flB3q85OsXkv2HRn+DQ=="/>
         </item>
     </channel>
 </rss>
