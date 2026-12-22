@@ -3,6 +3,22 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.28</title>
+            <pubDate>Tue, 22 Dec 2026 12:56:53 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>268</sparkle:version>
+            <sparkle:shortVersionString>2.16.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.28
+
+- Word-by-word lyrics in full screen use much less battery.
+- Long words that wrap onto two rows now light up fully.
+- Lyrics catch up faster after you skip back while paused.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.28/Now-2.16.28.zip" length="9303345" type="application/octet-stream" sparkle:edSignature="ZZayS/08cEX5eU5CaHxGACUgmj9uz6GM2yQC8+pTOTRF1AI6EvvsWA4HPDUgwBaP1BDb7sTmEiGuGc2+XB14Bw=="/>
+        </item>
+        <item>
             <title>2.16.27</title>
             <pubDate>Tue, 22 Dec 2026 12:45:25 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -29,23 +45,6 @@
 - Now uses much less battery while music plays with lyrics on the widget.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.26/Now-2.16.26.zip" length="9287278" type="application/octet-stream" sparkle:edSignature="VoqAjGyFDgyZepxKzPXRlXXTVk0EFIKzjeaMlS3WrCcir0Nz7RT5edirNmPMmXB+eO5flB3q85OsXkv2HRn+DQ=="/>
-        </item>
-        <item>
-            <title>2.16.25</title>
-            <pubDate>Thu, 17 Dec 2026 16:09:56 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>265</sparkle:version>
-            <sparkle:shortVersionString>2.16.25</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.25
-
-- Pressing Escape closes the full-screen player right away.
-- Skipping songs quickly no longer makes the cover jump.
-- Swiping the artwork feels more natural when you let go or swipe far.
-- A calmer bounce when you press play.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.25/Now-2.16.25.zip" length="9283450" type="application/octet-stream" sparkle:edSignature="TsVrJ3Mzjna3K70XpdT8bEmIpYqqFZnoyidFGi5nxW3A0RB77wmzuu48xvgVVmOYfKSz4NMuOBzFLrRTVpm+AQ=="/>
         </item>
     </channel>
 </rss>
