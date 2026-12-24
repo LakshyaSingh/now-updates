@@ -3,6 +3,21 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.33</title>
+            <pubDate>Thu, 24 Dec 2026 14:47:20 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>273</sparkle:version>
+            <sparkle:shortVersionString>2.16.33</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.33
+
+- On a touchscreen Mac, scroll the full-screen lyrics with your finger.
+- Swipe the full-screen cover with your finger to change song, or up and down for volume.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.33/Now-2.16.33.zip" length="9252515" type="application/octet-stream" sparkle:edSignature="dZDo/UxVFhX52bTnkW1IlVthEMQzc3DruwhVtWFYqq97esMSVLp0LmY/X1/+2v6MfVOmaRJzkbe+I6HPJJY7Ag=="/>
+        </item>
+        <item>
             <title>2.16.32</title>
             <pubDate>Thu, 24 Dec 2026 03:08:25 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -31,21 +46,6 @@
 - Lyrics in the full-screen player move from line to line softly again, without a brief flash at the start.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.31/Now-2.16.31.zip" length="9220168" type="application/octet-stream" sparkle:edSignature="bXQPU7KRyQO3nGEIessvUiiGBC4LO8CcXpIXrQWB9cXMbAW0bP/47fbi3QUzGFpAM8xHyQAOwIaqumlRE+a3CA=="/>
-        </item>
-        <item>
-            <title>2.16.30</title>
-            <pubDate>Tue, 22 Dec 2026 14:29:30 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>270</sparkle:version>
-            <sparkle:shortVersionString>2.16.30</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.30
-
-- The full-screen player uses far less CPU while lyrics are moving.
-- Lyrics rest while the full-screen player is out of sight, and pick up at the right line when you return.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.30/Now-2.16.30.zip" length="9220011" type="application/octet-stream" sparkle:edSignature="Xd+ztCk3E5LFESWF/c9QMlpyGDg3LfLwzA64EIFWm+dgl+lrRUqVCf8M9Uke1hHUed6JZbPxj5UULrhCVfpHAA=="/>
         </item>
     </channel>
 </rss>
