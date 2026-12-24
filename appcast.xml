@@ -3,6 +3,22 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.32</title>
+            <pubDate>Thu, 24 Dec 2026 03:08:25 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>272</sparkle:version>
+            <sparkle:shortVersionString>2.16.32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.32
+
+- Settings has a fresh look, with a new sidebar, cleaner cards and a short explanation under more settings.
+- Presets now show a small drawing of each layout.
+- Windows, buttons and sliders across Now match the current macOS style.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.32/Now-2.16.32.zip" length="9234451" type="application/octet-stream" sparkle:edSignature="B11dHV0mjmtfpSqTVOO+c4nSjb5aY+E9bS1GlxTarqRQl+Rb+JhFEavF7PryHCyqr6igNpS+j+dwOZmb59HRDg=="/>
+        </item>
+        <item>
             <title>2.16.31</title>
             <pubDate>Tue, 22 Dec 2026 14:44:42 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -30,20 +46,6 @@
 - Lyrics rest while the full-screen player is out of sight, and pick up at the right line when you return.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.30/Now-2.16.30.zip" length="9220011" type="application/octet-stream" sparkle:edSignature="Xd+ztCk3E5LFESWF/c9QMlpyGDg3LfLwzA64EIFWm+dgl+lrRUqVCf8M9Uke1hHUed6JZbPxj5UULrhCVfpHAA=="/>
-        </item>
-        <item>
-            <title>2.16.29</title>
-            <pubDate>Tue, 22 Dec 2026 13:52:51 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>269</sparkle:version>
-            <sparkle:shortVersionString>2.16.29</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.29
-
-- Behind-the-scenes cleanup: removed old code and files the app no longer uses. Everything works the same as before.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.29/Now-2.16.29.zip" length="9207264" type="application/octet-stream" sparkle:edSignature="1iAzkB6MDkS5qp1aFd4Zhqnn/aQ64uH2TDt1SEhozg4l/DVFoK93P5ozVH+sGsFlAKlMTHAwUpf3LC4xTAqlAQ=="/>
         </item>
     </channel>
 </rss>
