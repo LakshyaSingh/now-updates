@@ -3,6 +3,20 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.36</title>
+            <pubDate>Sun, 27 Dec 2026 14:44:45 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>276</sparkle:version>
+            <sparkle:shortVersionString>2.16.36</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.36
+
+- Aeri, formerly ytm-rs, now appears with its new name and logo.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.36/Now-2.16.36.zip" length="9410965" type="application/octet-stream" sparkle:edSignature="fohgdO0+psYukLDjZRp6Qh/zeXegM+s1CFpUYxyl96XY/hK/PJZqqwFZfcODsJ04qlNTaptSXbt3JNzMgxWsBw=="/>
+        </item>
+        <item>
             <title>2.16.35</title>
             <pubDate>Sun, 27 Dec 2026 13:55:25 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -32,21 +46,6 @@
 - Swipe the widget's cover with your finger to change song, or up and down for volume.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.34/Now-2.16.34.zip" length="9282547" type="application/octet-stream" sparkle:edSignature="J1/mbH0cD6INGRO3ukoFjQiynPOQ6XDorxPSuvKZ4iloY3wke6c7H/SOBP5YN6bcRU4JMCLxaqgDuip1O2w9AQ=="/>
-        </item>
-        <item>
-            <title>2.16.33</title>
-            <pubDate>Thu, 24 Dec 2026 14:47:20 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>273</sparkle:version>
-            <sparkle:shortVersionString>2.16.33</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.33
-
-- On a touchscreen Mac, scroll the full-screen lyrics with your finger.
-- Swipe the full-screen cover with your finger to change song, or up and down for volume.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.33/Now-2.16.33.zip" length="9252515" type="application/octet-stream" sparkle:edSignature="dZDo/UxVFhX52bTnkW1IlVthEMQzc3DruwhVtWFYqq97esMSVLp0LmY/X1/+2v6MfVOmaRJzkbe+I6HPJJY7Ag=="/>
         </item>
     </channel>
 </rss>
