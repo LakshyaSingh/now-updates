@@ -3,6 +3,22 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.35</title>
+            <pubDate>Sun, 27 Dec 2026 13:55:25 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>275</sparkle:version>
+            <sparkle:shortVersionString>2.16.35</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.35
+
+- A new welcome guide. Pick your widget's look, see your song appear, and try the shortcuts. Open it any time from Settings.
+- The show or hide widget shortcut works again.
+- A new installer window.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.35/Now-2.16.35.zip" length="9405387" type="application/octet-stream" sparkle:edSignature="WJ5e3PbCwl0kVtCHC7TmzRV+vm5nB/oUFffzrU3PgtNCRzm67I9Ma9Os3n2GN1EblWeL6uzgp+b5msVmqNYlBw=="/>
+        </item>
+        <item>
             <title>2.16.34</title>
             <pubDate>Thu, 24 Dec 2026 14:54:18 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -31,22 +47,6 @@
 - Swipe the full-screen cover with your finger to change song, or up and down for volume.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.33/Now-2.16.33.zip" length="9252515" type="application/octet-stream" sparkle:edSignature="dZDo/UxVFhX52bTnkW1IlVthEMQzc3DruwhVtWFYqq97esMSVLp0LmY/X1/+2v6MfVOmaRJzkbe+I6HPJJY7Ag=="/>
-        </item>
-        <item>
-            <title>2.16.32</title>
-            <pubDate>Thu, 24 Dec 2026 03:08:25 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>272</sparkle:version>
-            <sparkle:shortVersionString>2.16.32</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.32
-
-- Settings has a fresh look, with a new sidebar, cleaner cards and a short explanation under more settings.
-- Presets now show a small drawing of each layout.
-- Windows, buttons and sliders across Now match the current macOS style.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.32/Now-2.16.32.zip" length="9234451" type="application/octet-stream" sparkle:edSignature="B11dHV0mjmtfpSqTVOO+c4nSjb5aY+E9bS1GlxTarqRQl+Rb+JhFEavF7PryHCyqr6igNpS+j+dwOZmb59HRDg=="/>
         </item>
     </channel>
 </rss>
