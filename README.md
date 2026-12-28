@@ -8,7 +8,7 @@ A quiet overlay on your desktop while you work, and a full screen view with time
 
 [**Download the latest release**](https://github.com/LakshyaSingh/now-updates/releases/latest) &nbsp;·&nbsp; macOS 14 or later &nbsp;·&nbsp; Updates itself
 
-<img src="docs/desktop-overlay-artist.jpg" width="100%" alt="The Now overlay sitting at the bottom left of the macOS desktop, showing album art, track name, and artist">
+<img src="docs/desktop-overlay.jpg" width="100%" alt="The Now overlay sitting at the bottom left of the macOS desktop, showing album art, the track name Only Want You, and the current lyric line">
 
 </div>
 
@@ -40,9 +40,9 @@ The line being sung stays sharp and bright while the rest fall out of focus, and
 
 ### Lyrics in the overlay
 
-The overlay can show the current lyric line under the title, moving in time with the song, without taking over your screen.
+The overlay can show the current lyric line under the title, moving in time with the song, without taking over your screen, as in the picture at the top. When a track has no lyrics, it shows the artist instead.
 
-<img src="docs/desktop-overlay.jpg" width="100%" alt="Desktop overlay showing album art, the track name Only Want You, and the current lyric line">
+<img src="docs/desktop-overlay-artist.jpg" width="100%" alt="Desktop overlay on a track with no lyrics, showing album art, track name, and artist">
 
 ### Settings
 
