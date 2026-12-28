@@ -102,7 +102,7 @@ A short setup assistant runs on first launch and asks for what it needs:
 
 If you use Safari, also enable **Develop → Allow JavaScript from Apple Events**. In Chrome the same setting lives under **View → Developer**.
 
-Then open **Settings → Sources** and turn on the players you actually use. Everything else is ignored, which is what stops a random video tab from taking over the overlay.
+Then open **Settings → Music Sources** and turn on the players you actually use. Everything else is ignored, which is what stops a random video tab from taking over the overlay.
 
 ---
 
