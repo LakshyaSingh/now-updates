@@ -42,11 +42,11 @@ The line being sung stays sharp and bright while the rest fall out of focus, and
 
 The overlay can show the current lyric line under the title, moving in time with the song, without taking over your screen.
 
-<img src="docs/desktop-overlay.jpg" width="100%" alt="Desktop overlay showing album art, track name, and the current lyric line">
+<img src="docs/desktop-overlay.jpg" width="100%" alt="Desktop overlay showing album art, the track name Only Want You, and the current lyric line">
 
 ### Settings
 
-<img src="docs/settings.jpg" width="70%" alt="Settings window showing appearance presets and a live preview of the desktop widget">
+<img src="docs/settings.png" width="70%" alt="Settings window on the Appearance page, showing the four presets and a live preview of the desktop widget">
 
 ---
 
