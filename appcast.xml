@@ -3,6 +3,21 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.37</title>
+            <pubDate>Tue, 29 Dec 2026 00:16:14 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>277</sparkle:version>
+            <sparkle:shortVersionString>2.16.37</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.37
+
+- Showing or hiding lyrics in the full-screen player no longer freezes it for a couple of seconds.
+- The full-screen player stays smooth while long song and artist names scroll.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.37/Now-2.16.37.zip" length="9411255" type="application/octet-stream" sparkle:edSignature="skFo+4MKEQREM7hDIJ3TQe/xXAOtF4RP5/oz1He5PJj11psN8H6wdk4C62uNVJnMKvRA4wH2VWVGaVPlLBPkCA=="/>
+        </item>
+        <item>
             <title>2.16.36</title>
             <pubDate>Sun, 27 Dec 2026 14:44:45 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -31,21 +46,6 @@
 - A new installer window.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.35/Now-2.16.35.zip" length="9405387" type="application/octet-stream" sparkle:edSignature="WJ5e3PbCwl0kVtCHC7TmzRV+vm5nB/oUFffzrU3PgtNCRzm67I9Ma9Os3n2GN1EblWeL6uzgp+b5msVmqNYlBw=="/>
-        </item>
-        <item>
-            <title>2.16.34</title>
-            <pubDate>Thu, 24 Dec 2026 14:54:18 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>274</sparkle:version>
-            <sparkle:shortVersionString>2.16.34</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.34
-
-- On a touchscreen Mac, tap the widget's cover to open large playback buttons and a volume slider.
-- Swipe the widget's cover with your finger to change song, or up and down for volume.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.34/Now-2.16.34.zip" length="9282547" type="application/octet-stream" sparkle:edSignature="J1/mbH0cD6INGRO3ukoFjQiynPOQ6XDorxPSuvKZ4iloY3wke6c7H/SOBP5YN6bcRU4JMCLxaqgDuip1O2w9AQ=="/>
         </item>
     </channel>
 </rss>
