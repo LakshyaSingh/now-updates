@@ -3,6 +3,20 @@
     <channel>
         <title>Now</title>
         <item>
+            <title>2.16.38</title>
+            <pubDate>Fri, 01 Jan 2027 11:29:12 -0800</pubDate>
+            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
+            <sparkle:version>278</sparkle:version>
+            <sparkle:shortVersionString>2.16.38</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Now 2.16.38
+
+- Lyrics in the full-screen player move more smoothly from line to line, most noticeably on long lines and on MacBook displays.
+]]></description>
+            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.38/Now-2.16.38.zip" length="9411593" type="application/octet-stream" sparkle:edSignature="LymrnMAMDSa5EWeUd/XRdeb6W+r3OM9k7n4wF2KYOoNmmHrpZ4SDzBV/g44us8HMu0i3Z55yCyoK5inpH6DTDg=="/>
+        </item>
+        <item>
             <title>2.16.37</title>
             <pubDate>Tue, 29 Dec 2026 00:16:14 -0800</pubDate>
             <link>https://github.com/LakshyaSingh/now-updates/releases</link>
@@ -30,22 +44,6 @@
 - Aeri, formerly ytm-rs, now appears with its new name and logo.
 ]]></description>
             <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.36/Now-2.16.36.zip" length="9410965" type="application/octet-stream" sparkle:edSignature="fohgdO0+psYukLDjZRp6Qh/zeXegM+s1CFpUYxyl96XY/hK/PJZqqwFZfcODsJ04qlNTaptSXbt3JNzMgxWsBw=="/>
-        </item>
-        <item>
-            <title>2.16.35</title>
-            <pubDate>Sun, 27 Dec 2026 13:55:25 -0800</pubDate>
-            <link>https://github.com/LakshyaSingh/now-updates/releases</link>
-            <sparkle:version>275</sparkle:version>
-            <sparkle:shortVersionString>2.16.35</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Now 2.16.35
-
-- A new welcome guide. Pick your widget's look, see your song appear, and try the shortcuts. Open it any time from Settings.
-- The show or hide widget shortcut works again.
-- A new installer window.
-]]></description>
-            <enclosure url="https://github.com/LakshyaSingh/now-updates/releases/download/v2.16.35/Now-2.16.35.zip" length="9405387" type="application/octet-stream" sparkle:edSignature="WJ5e3PbCwl0kVtCHC7TmzRV+vm5nB/oUFffzrU3PgtNCRzm67I9Ma9Os3n2GN1EblWeL6uzgp+b5msVmqNYlBw=="/>
         </item>
     </channel>
 </rss>
